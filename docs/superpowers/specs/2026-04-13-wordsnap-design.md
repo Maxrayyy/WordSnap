@@ -32,7 +32,6 @@ WordSnap/
 │   │   ├── index.ts               # Service Worker 入口，消息路由
 │   │   ├── api-adapter/           # AI API 统一适配层
 │   │   │   ├── types.ts           # 统一接口定义
-│   │   │   ├── base-adapter.ts    # 基类
 │   │   │   ├── openai-adapter.ts  # OpenAI 兼容协议
 │   │   │   └── registry.ts        # adapter 注册/获取
 │   │   ├── storage/               # 数据存储模块
@@ -83,6 +82,7 @@ enum MessageType {
   // 单词本
   ADD_WORD = 'ADD_WORD',
   REMOVE_WORD = 'REMOVE_WORD',
+  UPDATE_WORD = 'UPDATE_WORD',
   GET_WORDS = 'GET_WORDS',
   EXPORT_WORDS = 'EXPORT_WORDS',
   IMPORT_WORDS = 'IMPORT_WORDS',
@@ -107,6 +107,10 @@ interface MessageMap {
   };
   [MessageType.REMOVE_WORD]: {
     request: { id: string };
+    response: { success: boolean };
+  };
+  [MessageType.UPDATE_WORD]: {
+    request: { id: string; updates: Partial<WordEntry> };
     response: { success: boolean };
   };
   [MessageType.GET_WORDS]: {
