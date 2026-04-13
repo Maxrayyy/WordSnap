@@ -1,0 +1,56 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 300px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+.popup-container { padding: 16px; }
+.popup-title { font-size: 18px; font-weight: 600; margin-bottom: 12px; color: #1a1a1a; }
+
+.search-box { margin-bottom: 12px; }
+.search-box input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+}
+.search-box input:focus { outline: none; border-color: #4A90D9; }
+
+#search-result {
+  padding: 8px 0;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.recent-words h3 { font-size: 12px; color: #999; margin-bottom: 8px; }
+.recent-words ul { list-style: none; }
+.recent-words li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+}
+.recent-words li .word { color: #1a1a1a; font-weight: 500; }
+.recent-words li .translation { color: #888; }
+
+.popup-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+.popup-footer button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: #4A90D9;
+  font-family: inherit;
+}
+.popup-footer button:hover { text-decoration: underline; }

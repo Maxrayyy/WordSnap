@@ -1,0 +1,157 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container { max-width: 800px; margin: 0 auto; padding: 24px; }
+h1 { font-size: 24px; margin-bottom: 20px; color: #1a1a1a; }
+
+.tabs {
+  display: flex;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 24px;
+}
+.tab {
+  padding: 10px 20px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  font-family: inherit;
+}
+.tab:hover { color: #333; }
+.tab.active { color: #4A90D9; border-bottom-color: #4A90D9; }
+
+.tab-content {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.form-group { margin-bottom: 16px; }
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 4px;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #4A90D9;
+  box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.2);
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+}
+.btn-primary { background: #4A90D9; color: white; }
+.btn-primary:hover { background: #357ABD; }
+.btn-secondary { background: #f0f0f0; color: #333; border: 1px solid #ddd; }
+.btn-secondary:hover { background: #e0e0e0; }
+.btn-danger { background: #e53935; color: white; }
+.btn-danger:hover { background: #c62828; }
+
+.settings-section {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e0e0e0;
+}
+.settings-section h3 { font-size: 16px; margin-bottom: 16px; color: #1a1a1a; }
+
+.checkbox-group { display: flex; flex-direction: column; gap: 8px; }
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.status-message {
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-top: 8px;
+}
+.status-success { background: #e8f5e9; color: #2e7d32; }
+.status-error { background: #ffebee; color: #c62828; }
+
+.search-bar { margin-bottom: 16px; }
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.actions-bar { display: flex; gap: 8px; margin-bottom: 16px; }
+
+.word-list { list-style: none; }
+.word-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.word-item:last-child { border-bottom: none; }
+.word-info { flex: 1; }
+.word-text { font-weight: 500; color: #1a1a1a; }
+.word-translation { color: #666; font-size: 13px; }
+.word-meta { color: #999; font-size: 12px; }
+.word-actions { display: flex; gap: 8px; }
+
+.flashcard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0;
+}
+.flashcard {
+  width: 400px;
+  min-height: 250px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.flashcard:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.15); }
+.flashcard-word { font-size: 28px; font-weight: 600; color: #1a1a1a; margin-bottom: 8px; }
+.flashcard-phonetic { font-size: 16px; color: #888; margin-bottom: 16px; }
+.flashcard-translation { font-size: 20px; color: #333; text-align: center; margin-bottom: 8px; }
+.flashcard-context { font-size: 14px; color: #888; font-style: italic; text-align: center; }
+.flashcard-divider { width: 80%; height: 1px; background: #e0e0e0; margin: 16px 0; }
+.flashcard-actions { display: flex; gap: 16px; margin-top: 24px; }
+.flashcard-empty { text-align: center; color: #999; padding: 40px; }
+.flashcard-progress { margin-top: 16px; color: #999; font-size: 13px; }

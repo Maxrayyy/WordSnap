@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1 class="popup-title">WordSnap</h1>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="输入单词查询...">
+    </div>
+    <div id="search-result" style="display:none"></div>
+    <div class="recent-words">
+      <h3>最近添加</h3>
+      <ul id="recent-list"></ul>
+    </div>
+    <div class="popup-footer">
+      <button id="open-wordbook">📖 单词本 (<span id="word-count">0</span>)</button>
+      <button id="open-settings">⚙️ 设置</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
