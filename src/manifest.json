@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "WordSnap",
+  "version": "1.0.0",
+  "description": "AI 驱动的浏览器划词翻译插件，助力英语学习",
+  "permissions": ["storage", "contextMenus", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "translate-selection": {
+      "suggested_key": {
+        "default": "Alt+T"
+      },
+      "description": "翻译选中文本"
+    }
+  }
+}
