@@ -98,14 +98,37 @@ enum MessageType {
 ```typescript
 interface MessageMap {
   [MessageType.TRANSLATE]: {
-    request: { text: string; context?: string };
+    request: { text: string; context?: string; detailed?: boolean };
     response: { translation: string; details?: TranslationDetails };
   };
   [MessageType.ADD_WORD]: {
-    request: { word: string; translation: string; context?: string };
+    request: { word: string; translation: string; phonetic?: string; context?: string; sourceUrl?: string };
+    response: { success: boolean; duplicate?: boolean };
+  };
+  [MessageType.REMOVE_WORD]: {
+    request: { id: string };
     response: { success: boolean };
   };
-  // 其他消息类型同理
+  [MessageType.GET_WORDS]: {
+    request: { query?: string; offset?: number; limit?: number };
+    response: { words: WordEntry[]; total: number };
+  };
+  [MessageType.EXPORT_WORDS]: {
+    request: {};
+    response: { data: WordEntry[] };
+  };
+  [MessageType.IMPORT_WORDS]: {
+    request: { data: WordEntry[] };
+    response: { imported: number; skipped: number };
+  };
+  [MessageType.GET_SETTINGS]: {
+    request: {};
+    response: { settings: Settings };
+  };
+  [MessageType.UPDATE_SETTINGS]: {
+    request: { settings: Partial<Settings> };
+    response: { success: boolean };
+  };
 }
 ```
 
